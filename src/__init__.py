@@ -1,0 +1,1 @@
+"""Educational photovoltaic monitoring project."""
